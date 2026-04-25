@@ -1,0 +1,4 @@
+// Intentionally left without models.
+// This project uses filesystem JSON storage instead of Prisma ORM.
+// Keeping this file documents the architectural decision and prevents accidental
+// introduction of generated ORM runtime dependencies.
